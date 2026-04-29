@@ -34,4 +34,4 @@ OrbitOS is a premium **Multi-Tenant SaaS Task & User Management Platform** built
     ```
 
 ---
-Built with 🚀 by **Antigravity**
+Built with 🚀 by **Om Prakash Kumar**
